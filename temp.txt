@@ -1,0 +1,56 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+
+
+int main() {
+    int n, m,temp;
+    pair<int,int> A, B,curr;
+    cin >> n >> m;
+    vector<vector<char>> maze(n);
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < m; j ++){
+            maze[i].push_back(' ');
+            cin >> maze[i][j];
+            if (maze[i][j] == '.' || maze[i][j] == '#') {
+
+            } else if (maze[i][j] == 'A') {
+                A = {i,j};
+            } else if (maze[i][j]=='B') {
+                B = {i,j};
+            }
+        }
+    }   
+    vector<pair<int,int>> seen = {A};
+    queue<pair<int,int>> active = {A};
+    while (!active.empty()) {
+        temp = active.size();
+        for (int j = 0; j < temp; j++ ) {
+            curr = acitve.front();
+            
+            q.pop();
+        }
+    }
+    
+
+
+    
+    
+
+}
+
+
+
+
+if (maze[i-1][j-1]!= '#') {
+                    graph[{i,j}].insert({i-1,j-1});
+                }
+                if (maze[i+1][j-1]!= '#') {
+                    graph[{i,j}].insert({i+1,j-1});
+                }
+                if (maze[i-1][j+1]!= '#') {
+                    graph[{i,j}].insert({i-1,j+1});
+                }
+                if (maze[i+1][j+1]!= '#') {
+                    graph[{i,j}].insert({i+1,j+1});
+                }
